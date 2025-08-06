@@ -1,0 +1,74 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\bfseries}{}{0em}{}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Prianto Chandra Dey}}\\
+\vspace{0.2cm}
+priantodey12@gmail.com \quad | \quad +8801643799231 \\
+priantodey / PriantoDey  \\
+Tilaghor,Sylhet,Bangladesh
+\end{center}
+
+\vspace{0.5cm}
+
+\section*{Objective}
+I am prianto Chandra Dey . I am studying at MU . I am looking for the android app development position.
+
+\section*{Education}
+\textbf{Metropolitan University} \hfill \textit{2023-2026} \\
+Degree Name ( B.Sc. in Software Engineering) \\
+Relevant Courses: learn android at bongo academy\\
+\textbf{Sylhet Science And Technology College} \hfill
+\textit{2019-2021} \\
+ Intermediate / Equivalent\\
+\textbf{Syed Afroz Firoz Academy}\hfill
+\textit{2019}\\
+School level
+
+
+\section*{Skills}
+\begin{itemize}[leftmargin=1.5em]
+
+    \item \textbf{Programming:} C, C++,java, Python, xml.
+    \item \textbf{Tools:} github,git,mysql,latex
+    \item \textbf{Soft Skills:}  Communication,Teamwork, Problem-solving
+\end{itemize}
+
+\section*{Projects}
+\textbf{BMI Calculator} \hfill \textit{Java and XML} \\
+Calculating app. \\
+\textbf{Key Features: }
+\begin{itemize}
+    \item 1
+    \item 2
+\end{itemize}
+
+\section*{Experience}
+\textbf{working as a freelance developer} \hfill \textit{2024-2025} \\
+
+
+\section*{Languages}
+\begin{itemize}[leftmargin=1.5em]
+    \item Bangla  - Native
+    \item English – Fluent
+    
+\end{itemize}
+
+\section*{References}
+\textbf{Wadia Iqbal Chowdhury} \\
+Senior Lecturer, \\
+Software Engineering, \\
+Metropolitan University.
+
+
+\end{document}
